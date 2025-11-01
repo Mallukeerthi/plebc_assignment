@@ -1,0 +1,16 @@
+{
+  "token": "11R7XVSLVW",
+  "image_path": "background_token_11R7XVSLVW.png",
+  "csv_path": "sensors_token_11R7XVSLVW.csv",
+  "thresholds": {
+    "low": 74.0,
+    "high": 164.0
+  },
+  "scale_factor": 1.5,
+  "anomaly_rule": "value_scaled > high",
+  "output": {
+    "processed_image": "output_overlay.png",
+    "anomalies_json": "anomalies.json",
+    "summary_csv": "summary.csv"
+  }
+}

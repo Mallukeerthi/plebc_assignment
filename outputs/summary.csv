@@ -1,0 +1,2 @@
+total_rows_csv,valid_rows_after_cleaning,anomalies_count,scale_factor,threshold_high,value_min,value_max,value_scaled_min,value_scaled_max
+605,600,85,1.5,164.0,0.0,211.47,0.0,317.205
